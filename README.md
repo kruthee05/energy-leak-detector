@@ -20,13 +20,7 @@ A modern React frontend application for detecting energy overconsumption and bui
 - **Savings Widget**: Estimated cost and energy savings potential
 - **Real-time Notifications**: Pop-up alerts for energy leaks with pulsing animations
 
-## 🎨 Design System
 
-- **Theme**: Blue-green gradient (#11998E → #38EF7D)
-- **Alerts**: Strong red (#E63946) with pulsing glow effects
-- **Typography**: Inter font family for modern, clean appearance
-- **Animations**: Smooth Framer Motion transitions and hover effects
-- **Responsive**: Mobile-first design with TailwindCSS
 
 ## 🚀 Getting Started
 
@@ -111,28 +105,7 @@ src/
 - Touch-friendly interactive elements
 - Optimized typography scaling
 
-## 🔧 Customization
 
-### Colors
-Edit `tailwind.config.js` to modify the color scheme:
-```javascript
-colors: {
-  'teal': '#11998E',
-  'green': '#38EF7D',
-  'alert-red': '#E63946',
-  // Add your custom colors
-}
-```
-
-### Animations
-Modify animation timings in `tailwind.config.js` or component files:
-```javascript
-animation: {
-  'float': 'float 6s ease-in-out infinite',
-  'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
-  // Add custom animations
-}
-```
 
 ## 📱 Browser Support
 
@@ -141,18 +114,11 @@ animation: {
 - Safari (latest)
 - Edge (latest)
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
 
-## 📄 License
 
-This project is licensed under the MIT License.
 
----
+
+
 
 Built with ❤️ for a sustainable future 🌱
